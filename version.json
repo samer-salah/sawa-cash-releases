@@ -1,0 +1,10 @@
+{
+  "versionCode": 4000011,
+  "versionName": "1.9",
+  "url": "https://github.com/samer-salah/sawa-cash-releases/releases/latest/download/sawa-cash.apk",
+  "publishedAt": "2026-12-06T23:49:15Z",
+  "notes": {
+    "ar": "• تختار رقم العميل من جهات الاتصال من غير ما التطبيق يطلب إذن جهات الاتصال.\n• شرح أوضح لإعدادات البطارية عشان رسايل المعاملات توصل في وقتها.\n• قراءة أدق لرسايل البنوك، ورسايل الأكواد وكلمات السر بتترفض ومابتتحفظش.\n• التطبيق بقى يبلّغك لما تنزل نسخة جديدة.\n• شيلنا أذونات مش محتاجينها: قراءة الرسايل القديمة وجهات الاتصال والتخزين.",
+    "en": "• Pick a customer's number from your contacts without giving the app contacts permission.\n• Clearer battery settings guide, so transaction messages arrive on time.\n• More accurate bank SMS reading; code and password messages are rejected and never stored.\n• The app now tells you when a new version is out.\n• Removed permissions the app doesn't need: reading old messages, contacts and storage."
+  }
+}
