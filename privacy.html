@@ -1,172 +1,192 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>سياسة الخصوصية — Sawa Cash</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: #f8fafc;
-            color: #1e293b;
-            line-height: 1.8;
-            padding: 20px;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: #fff;
-            border-radius: 16px;
-            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
-            padding: 40px 32px;
-        }
-        h1 {
-            font-size: 24px;
-            font-weight: 800;
-            color: #dc2626;
-            text-align: center;
-            margin-bottom: 8px;
-        }
-        .subtitle {
-            text-align: center;
-            color: #64748b;
-            font-size: 13px;
-            margin-bottom: 32px;
-        }
-        h2 {
-            font-size: 17px;
-            font-weight: 700;
-            color: #1e293b;
-            margin-top: 28px;
-            margin-bottom: 12px;
-            padding-bottom: 6px;
-            border-bottom: 2px solid #f1f5f9;
-        }
-        p {
-            font-size: 14px;
-            color: #475569;
-            margin-bottom: 10px;
-        }
-        ul {
-            padding-right: 20px;
-            margin-bottom: 12px;
-        }
-        li {
-            font-size: 14px;
-            color: #475569;
-            margin-bottom: 6px;
-        }
-        .highlight {
-            background: #fef2f2;
-            border-right: 3px solid #dc2626;
-            padding: 12px 16px;
-            border-radius: 8px;
-            margin: 16px 0;
-        }
-        .highlight p {
-            color: #991b1b;
-            font-weight: 600;
-            font-size: 13px;
-        }
-        .footer {
-            text-align: center;
-            margin-top: 32px;
-            padding-top: 20px;
-            border-top: 1px solid #f1f5f9;
-            color: #94a3b8;
-            font-size: 12px;
-        }
-    </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>سياسة الخصوصية | Sawa Cash</title>
+<meta name="description" content="إزاي Sawa Cash بيتعامل مع رسائل المحافظ وبياناتك: إيه اللي بنقراه، وإيه اللي مش بنلمسه أبدًا، وبنخزّن إيه، وإزاي تمسح حسابك." />
+<link rel="canonical" href="https://samer-salah.github.io/sawa-cash-releases/privacy.html" />
+<meta name="theme-color" content="#7C3AED" />
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:site_name" content="Sawa Cash" />
+<meta property="og:title" content="سياسة الخصوصية | Sawa Cash" />
+<meta property="og:description" content="إيه اللي بنقراه، وإيه اللي مش بنلمسه أبدًا، وإزاي تمسح حسابك." />
+<meta property="og:url" content="https://samer-salah.github.io/sawa-cash-releases/privacy.html" />
+<meta property="og:image" content="https://samer-salah.github.io/sawa-cash-releases/assets/og-image.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css" />
+<script src="assets/consent.js" data-ga-id="" defer></script>
 </head>
 <body>
-    <div class="container">
-        <h1>سياسة الخصوصية</h1>
-        <p class="subtitle">آخر تحديث: نوفمبر 2026</p>
 
-        <h2>١. مقدمة</h2>
-        <p>تشرح هذه السياسة كيف يجمع تطبيق Sawa Cash (سوا كاش) بياناتك ويستخدمها ويحميها. سوا كاش يتابع حساباتك ومحافظك الإلكترونية ويسجّل معاملاتك، <strong>ولا يحوّل أموالاً ولا يتحكم في رصيدك</strong>.</p>
-        <p>باستخدامك للتطبيق، أنت توافق على هذه السياسة.</p>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="./"><img src="assets/logo.png" alt="" />Sawa Cash</a>
+    <a class="nav-back" href="./">← الصفحة الرئيسية</a>
+  </div>
+</header>
 
-        <h2>٢. البيانات التي نجمعها</h2>
-        <ul>
-            <li><strong>بيانات الحساب:</strong> الاسم، البريد الإلكتروني، رقم الهاتف، وكلمة المرور (مخزّنة مشفّرة بخوارزمية آمنة، لا نحفظها كنص صريح).</li>
-            <li><strong>رسائل SMS:</strong> رسائل المعاملات المالية من المحافظ والبنوك فقط (التفاصيل في القسم ٣).</li>
-            <li><strong>المعاملات والحسابات:</strong> المعاملات المستخرجة، الأرصدة، الخطوط والمحافظ، التصنيفات، والعملاء والديون التي تسجّلها بنفسك.</li>
-            <li><strong>الأجهزة والخطوط:</strong> معرّف الجهاز، بيانات الشريحة (رقم الخط واسم المشغّل) لربط المعاملات بالخط الصحيح، ورمز الإشعارات (Firebase) لإرسال التنبيهات.</li>
-            <li><strong>جهات الاتصال:</strong> لا نرفع دفتر عناوينك. عند اختيارك عميلاً من جهات الاتصال يقرأ التطبيق الاسم والرقم الذي اخترته فقط، وتُطلب الصلاحية وقت الاستخدام فقط.</li>
-            <li><strong>الكاميرا:</strong> تُستخدم لمسح رموز QR لربط جهاز بحسابك، ولا تُحفظ الصور.</li>
-        </ul>
-        <p>لا نجمع بيانات الموقع الجغرافي، ولا نجمع أرقام البطاقات أو رموز التحقق (OTP) أو كلمات المرور البنكية.</p>
+<main class="page">
+  <div class="page-head">
+    <span class="eyebrow">الخصوصية</span>
+    <h1>سياسة الخصوصية</h1>
+    <p class="updated">آخر تحديث: 20 نوفمبر 2026</p>
+  </div>
 
-        <h2>٣. رسائل SMS</h2>
-        <div class="highlight">
-            <p>يقرأ التطبيق رسائل المعاملات المالية فقط، ويتجاهل رسائل رموز التحقق وكلمات المرور وأرقام PIN وCVV على الجهاز نفسه قبل إرسال أي شيء.</p>
-        </div>
-        <ul>
-            <li>صلاحية قراءة واستقبال SMS هي الوظيفة الأساسية للتطبيق: تسجيل معاملاتك المالية تلقائياً من رسائل المحافظ والبنوك.</li>
-            <li>يُرسل التطبيق إلى السيرفر نص رسالة المعاملة مع البيانات المستخرجة منها (المبلغ، الرصيد، رقم العملية، الطرف الآخر، التاريخ)، ويحتفظ السيرفر بنص الرسالة الأصلي مع المعاملة لمراجعتها وتصحيح التحليل ولعرضها لك، ما دام حسابك قائماً.</li>
-            <li>سجلات SMS التشخيصية (نسخ الرسائل الخام ومحاولات التحليل البديلة والرسائل غير المعروفة) تُحذف تلقائياً بعد 60 يوماً.</li>
-            <li>لا نستخدم رسائلك للإعلانات ولا نبيعها. نستخدمها فقط لتشغيل التطبيق وتحسين دقة قراءة الرسائل لحسابك.</li>
-            <li>يمكنك سحب صلاحية SMS في أي وقت من إعدادات الجهاز، وسيتوقف التسجيل التلقائي.</li>
-        </ul>
+  <div class="callout">
+    <p><strong>الخلاصة في سطور:</strong></p>
+    <ul>
+      <li>التطبيق بيقرا <strong>رسائل المعاملات اللي جاية من مزوّدي المحافظ بس</strong>. رسائلك الشخصية بتتجاهل على موبايلك ومش بتتبعت لنا.</li>
+      <li>التطبيق <strong>مش بيطلب صلاحية إرسال رسائل أو إجراء مكالمات</strong>، يعني مايقدرش يحوّل أو يسحب أو يدفع أي مبلغ نيابة عنك.</li>
+      <li>مش بنبيع بياناتك، ومش بنستخدمها في إعلانات.</li>
+      <li>تقدر تمسح حسابك من جوه التطبيق في أي وقت.</li>
+    </ul>
+  </div>
 
-        <h2>٤. تخزين البيانات والاحتفاظ بها</h2>
-        <ul>
-            <li>تُخزَّن بياناتك على سيرفر محمي، وتنتقل بين التطبيق والسيرفر عبر اتصال مشفّر (HTTPS).</li>
-            <li>نحتفظ بالبيانات ما دام حسابك قائماً، إلى أن تحذفه أنت أو تطلب حذفه.</li>
-            <li>عند حذف الحساب تُحذف بياناته وما يتبعها نهائياً (المحافظ والمعاملات ورسائل SMS والعملاء والديون والأجهزة والإشعارات).</li>
-            <li>لمنع تكرار الفترات التجريبية المجانية، نحتفظ بعد حذف الحساب ببصمة مشفّرة (hash) للهاتف وللشريحة مع مقدار ما استُخدم من الفترة التجريبية فقط. هذه البصمة لا تحتوي على اسمك أو بريدك أو رقمك أو أي معاملة، ولا يمكن الرجوع منها إلى رقم الهاتف أو الشريحة.</li>
-        </ul>
+  <nav class="toc" aria-label="محتويات الصفحة">
+    <ol>
+      <li><a href="#who">مين إحنا</a></li>
+      <li><a href="#sms">رسائل الـ SMS: إيه اللي بنقراه وإيه لأ</a></li>
+      <li><a href="#data">البيانات اللي بنجمعها</a></li>
+      <li><a href="#permissions">صلاحيات الموبايل وليه بنطلبها</a></li>
+      <li><a href="#use">بنستخدم البيانات في إيه</a></li>
+      <li><a href="#sharing">مين بيشوف البيانات</a></li>
+      <li><a href="#security">حماية البيانات</a></li>
+      <li><a href="#delete">الاحتفاظ بالبيانات ومسح الحساب</a></li>
+      <li><a href="#rights">حقوقك</a></li>
+      <li><a href="#website">الموقع الإلكتروني والكوكيز</a></li>
+      <li><a href="#children">المستخدمين أقل من 18 سنة</a></li>
+      <li><a href="#changes">التعديلات على السياسة</a></li>
+      <li><a href="#contact">التواصل معانا</a></li>
+    </ol>
+  </nav>
 
-        <h2>٥. مشاركة البيانات</h2>
-        <p>لا نبيع بياناتك ولا نشاركها لأغراض إعلانية. نستعين بمزوّدي خدمة لتشغيل التطبيق فقط:</p>
-        <ul>
-            <li><strong>Google Firebase Cloud Messaging:</strong> لإرسال الإشعارات إلى جهازك (يستلم رمز الإشعارات ونص التنبيه).</li>
-            <li><strong>أدوات تشغيل داخلية:</strong> إشعار عند وصول دفعة اشتراك (المبلغ والخط المحصّل فقط، دون نص الرسالة أو بيانات الدافع)، وتنبيهات أخطاء تقنية لفريق التشغيل.</li>
-            <li>قد نكشف بيانات إذا فرض القانون ذلك.</li>
-        </ul>
+  <h2 id="who">1. مين إحنا</h2>
+  <p>Sawa Cash تطبيق مصري لتنظيم حسابات المحافظ الإلكترونية. بيحوّل رسائل المعاملات اللي بتوصلك من مزوّدي المحافظ لسجل منظّم بالمبالغ والأرصدة، ومعاه دفتر لديون العملاء. السياسة دي بتشرح إزاي بنتعامل مع بياناتك في التطبيق وفي الموقع ده.</p>
+  <p>إحنا ملتزمين بقانون حماية البيانات الشخصية المصري رقم 151 لسنة 2020.</p>
 
-        <h2>٦. الأمان</h2>
-        <ul>
-            <li>اتصال مشفّر (HTTPS) بين التطبيق والسيرفر.</li>
-            <li>كلمات المرور مخزّنة مشفّرة ولا تُحفظ كنص صريح.</li>
-            <li>قفل التطبيق بالبصمة أو الوجه متاح من إعدادات التطبيق.</li>
-            <li>لا يوجد نظام آمن بنسبة 100%، ونعمل على تحديث الحماية باستمرار.</li>
-        </ul>
+  <h2 id="sms">2. رسائل الـ SMS: إيه اللي بنقراه وإيه لأ</h2>
+  <p>ده أهم جزء في السياسة، فهنشرحه بالتفصيل.</p>
+  <h3>إزاي الفلترة بتشتغل</h3>
+  <p>لما توصل رسالة على الموبايل اللي عليه التطبيق، <strong>الفحص بيحصل على الموبايل نفسه الأول</strong>. الرسالة مش بتتبعت لسيرفراتنا إلا لو اتحقق فيها الشرطين دول مع بعض:</p>
+  <ul>
+    <li>تكون جاية من <strong>مُرسِل معروف لمزوّد محفظة أو خدمة مالية</strong> (زي فودافون كاش، أورانج كاش، اتصالات كاش، وي باي، إنستاباي).</li>
+    <li>تكون بتوصف <strong>معاملة فعلية فيها مبلغ</strong> (استلام، تحويل، دفع، وهكذا).</li>
+  </ul>
+  <p>أي رسالة تانية، زي رسايلك مع أصحابك وعيلتك أو الرسائل الإعلانية حتى لو من نفس المزوّد، <strong>بتتجاهل على الموبايل ومش بتطلع منه</strong>.</p>
+  <h3>بنستخرج إيه من رسالة المعاملة</h3>
+  <ul>
+    <li>نوع العملية (استلام أو تحويل) والمبلغ والرسوم لو موجودة.</li>
+    <li>الرصيد بعد العملية لو مذكور في الرسالة.</li>
+    <li>رقم أو اسم الطرف التاني زي ما هو مكتوب في الرسالة.</li>
+    <li>الرقم المرجعي للعملية وتاريخها، والمحفظة والخط اللي وصلت عليه.</li>
+  </ul>
+  <p>بنحتفظ كمان بنص رسالة المعاملة الأصلي عشان نقدر نراجع دقة القراءة ونصلّح أي خطأ في التسجيل. النص ده بيتمسح لما تمسح حسابك (شوف <a href="#delete">البند 8</a>).</p>
 
-        <h2>٧. حقوقك</h2>
-        <ul>
-            <li>الاطلاع على بياناتك وتصدير معاملاتك (ملف Excel من بوابة الويب).</li>
-            <li>تعديل بياناتك داخل التطبيق.</li>
-            <li><strong>حذف حسابك وبياناتك نهائياً:</strong> من التطبيق (المزيد ← الحساب ← حذف الحساب)، أو بطلب عبر <a href="delete-account.html">صفحة طلب حذف الحساب</a>.</li>
-        </ul>
+  <h2 id="data">3. البيانات اللي بنجمعها</h2>
+  <ul>
+    <li><strong>بيانات الحساب:</strong> الاسم والبريد الإلكتروني ورقم الموبايل وكلمة المرور (بتتخزن متشفّرة بطريقة hash، ومحدش يقدر يقراها حتى إحنا).</li>
+    <li><strong>بيانات المعاملات:</strong> اللي اتشرحت في البند 2.</li>
+    <li><strong>البيانات اللي بتدخلها بنفسك:</strong> أسماء وأرقام عملائك، والديون والمدفوعات، وحساب النقدية، والفروع، والملاحظات.</li>
+    <li><strong>بيانات الأجهزة والخطوط:</strong> اسم الجهاز وطرازه، ومعرّفات تقنية بنستخدمها لربط الجهاز بحسابك وحمايته، وأرقام الخطوط وأماكن الشرائح (SIM) عشان نسجّل كل معاملة على الخط الصح، وحالة اتصال الجهاز.</li>
+    <li><strong>بيانات الاشتراك:</strong> باقتك وتاريخ التجديد، وبيانات تحويل الاشتراك (المبلغ والرقم المرجعي).</li>
+  </ul>
 
-        <h2>٨. الأطفال</h2>
-        <p>التطبيق غير موجّه لمن هم دون 18 عاماً، ولا نجمع عمداً بيانات منهم.</p>
+  <h2 id="permissions">4. صلاحيات الموبايل وليه بنطلبها</h2>
+  <ul>
+    <li><strong>استقبال وقراءة الرسائل (SMS):</strong> عشان نتعرّف على رسائل معاملات المحافظ زي ما اتشرح في البند 2.</li>
+    <li><strong>حالة الهاتف وأرقام الخطوط:</strong> عشان نعرف الرسالة وصلت على أنهي شريحة وأنهي خط.</li>
+    <li><strong>جهات الاتصال:</strong> بتُستخدم بس لما <strong>تختار بنفسك</strong> جهة اتصال عشان تضيفها كعميل. بناخد الاسم والرقم اللي اخترته بس، ومش بنرفع دفتر العناوين بتاعك.</li>
+    <li><strong>الكاميرا:</strong> عشان تمسح كود QR وتربط جهاز جديد بحسابك. مش بنحفظ أي صور.</li>
+    <li><strong>البصمة:</strong> لقفل التطبيق. بيانات البصمة بتفضل على موبايلك ومش بتوصلنا خالص.</li>
+    <li><strong>الإشعارات والتشغيل في الخلفية:</strong> عشان نسجّل المعاملات أول ما توصل وننبّهك بيها.</li>
+  </ul>
+  <div class="callout">
+    <p><strong>صلاحيات مش بنطلبها:</strong> إرسال الرسائل وإجراء المكالمات. ومن غيرهم التطبيق مايقدرش يعمل تحويل أو سحب أو دفع من محفظتك.</p>
+  </div>
 
-        <h2>٩. التغييرات على السياسة</h2>
-        <p>قد نحدّث هذه السياسة، وسنغيّر تاريخ آخر تحديث أعلاها، وننبّه المستخدمين عند التغييرات الجوهرية.</p>
+  <h2 id="use">5. بنستخدم البيانات في إيه</h2>
+  <ul>
+    <li>تسجيل معاملاتك وحساب أرصدتك وعمل التقارير.</li>
+    <li>تنبيهات حدود التحويل، وتذكيرات الاشتراك، والإشعارات اللي إنت مفعّلها.</li>
+    <li>تشغيل ميزات زي كشف حساب العميل على واتساب لما تطلبه بنفسك.</li>
+    <li>استعادة كلمة المرور والتواصل معاك بخصوص حسابك.</li>
+    <li>حماية الحساب واكتشاف الاستخدام غير المصرّح بيه.</li>
+    <li>تحسين دقة قراءة الرسائل.</li>
+  </ul>
+  <p>مش بنستخدم بياناتك في إعلانات، ومش بنبيعها ولا بنأجّرها لأي حد.</p>
 
-        <h2>١٠. التواصل</h2>
-        <p>للاستفسارات أو طلبات الحذف: <a href="mailto:sawacash.app@gmail.com">sawacash.app@gmail.com</a> أو واتساب/هاتف <a href="https://wa.me/201017271647" dir="ltr">01017271647</a> أو صفحة "تواصل معنا" في التطبيق.</p>
+  <h2 id="sharing">6. مين بيشوف البيانات</h2>
+  <ul>
+    <li><strong>مزوّدي خدمات بنعتمد عليهم في التشغيل:</strong> مزوّد الاستضافة السحابية اللي عليه سيرفراتنا (وممكن تكون سيرفراته برّه مصر)، ومزوّد إرسال البريد الإلكتروني لرسائل استعادة كلمة المرور. دول بيعالجوا البيانات بالقدر اللازم لتشغيل الخدمة بس.</li>
+    <li><strong>فريق الدعم الفني:</strong> عند الحاجة لحل مشكلة في حسابك، وفي أضيق نطاق.</li>
+    <li><strong>الجهات الرسمية:</strong> لو القانون المصري ألزمنا بكده.</li>
+  </ul>
+  <p>كشف الحساب اللي بتبعته لعميلك على واتساب بيتبعت من موبايلك إنت، وبتنطبق عليه سياسة واتساب.</p>
 
-        <h2 dir="ltr" style="text-align:left">English summary</h2>
-        <div dir="ltr" style="text-align:left">
-            <p>Sawa Cash tracks your wallets and logs your transactions. It does <strong>not</strong> transfer money or control your balance.</p>
-            <ul>
-                <li><strong>SMS:</strong> the app reads only financial-transaction messages (never OTP, password, PIN or CVV messages, which are filtered on the device). The message text and the extracted details (amount, balance, reference, counterparty, date) are sent to our server and kept with the transaction while your account exists. Diagnostic SMS logs are deleted after 60 days.</li>
-                <li><strong>Other data:</strong> account details, transactions, lines/wallets, customers and debts you enter, device and SIM line information, and a Firebase push token. Contacts are read only for the single contact you pick; they are not uploaded. Camera is used only to scan QR pairing codes.</li>
-                <li><strong>No location data, no card numbers, no ads, no selling of data.</strong> Service providers: Google Firebase Cloud Messaging (push notifications) and internal operational tools (payment notice with amount and line only; technical error alerts).</li>
-                <li><strong>Security:</strong> HTTPS in transit, hashed passwords, optional biometric app lock.</li>
-                <li><strong>Deletion:</strong> delete your account in the app (More → Account → Delete account) or request it at <a href="delete-account.html">/delete-account</a>. All account data is permanently removed, except a one-way hash of the phone and SIM identifiers together with how much of the free trial they used, kept only so a deleted-and-recreated account cannot restart the trial. It contains no name, email, number or transaction.</li>
-                <li><strong>Contact:</strong> <a href="mailto:sawacash.app@gmail.com">sawacash.app@gmail.com</a> · WhatsApp/phone: <a href="https://wa.me/201017271647">+20 101 727 1647</a></li>
-            </ul>
-        </div>
+  <h2 id="security">7. حماية البيانات</h2>
+  <ul>
+    <li>كل الاتصال بين التطبيق والسيرفر متشفّر (HTTPS).</li>
+    <li>كلمات المرور متخزنة بطريقة hash ومحدش يقدر يقراها.</li>
+    <li>البيانات الحساسة على موبايلك متخزنة في مساحة تخزين آمنة ومتشفّرة.</li>
+    <li>جلسات الدخول ليها صلاحية محدودة، وتقدر تقفل التطبيق بالبصمة.</li>
+  </ul>
+  <p>مفيش نظام آمن 100%، بس بنراجع إجراءات الحماية بشكل مستمر. ولو حصل أي اختراق يأثر على بياناتك، هنبلّغك أنت والجهات المختصة زي ما القانون بيطلب.</p>
 
-        <div class="footer">
-            <p>Sawa Cash © 2026 — جميع الحقوق محفوظة</p>
-        </div>
-    </div>
+  <h2 id="delete">8. الاحتفاظ بالبيانات ومسح الحساب</h2>
+  <p>بنحتفظ ببياناتك طول ما حسابك شغّال. وتقدر تمسح حسابك من إعدادات التطبيق في أي وقت (هيطلب منك كلمة المرور للتأكيد). لما تمسح الحساب:</p>
+  <ul>
+    <li><strong>كل بياناتك بتتمسح نهائيًا:</strong> الحساب، والمعاملات، ونصوص الرسائل، والعملاء والديون، والأجهزة والخطوط، والإشعارات، والتقييمات.</li>
+    <li>كل جلسات الدخول وأكواد ربط الأجهزة بتتلغي فورًا.</li>
+  </ul>
+  <p><strong>الحاجة الوحيدة اللي بتفضل:</strong> بصمة متشفّرة باتجاه واحد (hash) لمعرّف الجهاز والشرايح ومدة التجربة المجانية اللي اتستخدمت. البصمة دي مش بتكشف رقمك ولا اسمك، وبنستخدمها بس عشان مسح الحساب وعمل حساب جديد مايبدأش تجربة مجانية من الأول. ولو مش قادر تدخل التطبيق، تقدر تطلب المسح من غيره من صفحة <a href="delete-account.html">مسح الحساب</a>.</p>
+
+  <h2 id="rights">9. حقوقك</h2>
+  <p>من حقك حسب قانون حماية البيانات الشخصية:</p>
+  <ul>
+    <li>تعرف إيه البيانات اللي عندنا عنك وتاخد نسخة منها.</li>
+    <li>تصحّح أي بيانات غلط.</li>
+    <li>تطلب مسح بياناتك.</li>
+    <li>تعترض على أي استخدام لبياناتك أو تسحب موافقتك.</li>
+  </ul>
+  <p>عشان تستخدم أي حق من دول ابعتلنا على البريد الإلكتروني في <a href="#contact">البند 13</a>، وهنرد عليك في أقرب وقت.</p>
+
+  <h2 id="website">10. الموقع الإلكتروني والكوكيز</h2>
+  <p>الموقع ده ممكن يستخدم Google Analytics عشان نعرف عدد الزوار وجايين منين، <strong>بس بعد موافقتك</strong> من البانر اللي بيظهر أول مرة. ولو رفضت، مفيش كوكيز إحصائيات بتتحفظ. Google Analytics مالهوش أي وصول لبياناتك جوه التطبيق.</p>
+  <p>لو بعتّلنا بريدك أو رسالة من نموذج "اطلب الوصول المبكر"، هنستخدمها بس عشان نتواصل معاك بخصوص التطبيق.</p>
+
+  <h2 id="children">11. المستخدمين أقل من 18 سنة</h2>
+  <p>التطبيق معمول للبالغين (18 سنة فأكتر)، ومش بنجمع بيانات أطفال عن قصد.</p>
+
+  <h2 id="changes">12. التعديلات على السياسة</h2>
+  <p>ممكن نحدّث السياسة دي مع تطوير التطبيق. أي تعديل مهم هنبلّغك بيه جوه التطبيق أو على بريدك قبل ما يتطبّق، وتاريخ آخر تحديث هتلاقيه دايمًا فوق في أول الصفحة.</p>
+
+  <h2 id="contact">13. التواصل معانا</h2>
+  <ul class="contact-list">
+    <li>البريد الإلكتروني: <a href="mailto:sawacash.app@gmail.com">sawacash.app@gmail.com</a></li>
+    <li>الهاتف وواتساب: <a href="tel:+201017271647" dir="ltr">+20 101 727 1647</a></li>
+  </ul>
+</main>
+
+<footer class="site-foot">
+  <div class="inner">
+    <span>© 2026 Sawa Cash</span>
+    <nav aria-label="روابط الموقع">
+      <a href="./">الرئيسية</a>
+      <a href="plans.html">الباقات</a>
+      <a href="about.html">من نحن</a>
+      <a href="privacy.html">سياسة الخصوصية</a>
+      <a href="terms.html">شروط الاستخدام</a>
+      <a href="delete-account.html">مسح الحساب</a>
+    </nav>
+    <span class="tm">فودافون كاش، أورانج كاش، اتصالات كاش، وي باي، وإنستاباي علامات تجارية مملوكة لأصحابها، أما Sawa Cash فهو تطبيق مستقل ومش تابع لأي منهم.</span>
+  </div>
+</footer>
+
 </body>
 </html>

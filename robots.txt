@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samer-salah.github.io/sawa-cash-releases/sitemap.xml

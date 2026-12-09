@@ -1,25 +1,917 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sawa Cash</title>
-    <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f8fafc; color: #1e293b; display: flex; min-height: 100vh; align-items: center; justify-content: center; margin: 0; }
-        .card { background: #fff; border-radius: 16px; box-shadow: 0 4px 24px rgba(0,0,0,0.06); padding: 40px 32px; text-align: center; max-width: 420px; }
-        h1 { color: #dc2626; margin: 0 0 8px; }
-        p { color: #64748b; margin: 0 0 24px; }
-        a { display: block; margin: 10px 0; color: #1e293b; font-weight: 600; }
-    </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sawa Cash | تابع فودافون كاش وكل محافظك ودفتر الديون تلقائيًا</title>
+<meta name="description" content="Sawa Cash بيقرا رسائل معاملات فودافون كاش وأورانج كاش واتصالات كاش وإنستاباي ويسجّلها تلقائيًا، مع أرصدة كل خط، وتنبيهات حد التحويل، ودفتر ديون العملاء. مثالي لوكلاء الكاش." />
+<link rel="canonical" href="https://samer-salah.github.io/sawa-cash-releases/" />
+<meta name="theme-color" content="#7C3AED" />
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+
+<!-- Open Graph / Twitter: preview card when the link is shared on WhatsApp, Facebook, X -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:site_name" content="Sawa Cash" />
+<meta property="og:title" content="Sawa Cash | كل محافظك ودفتر ديونك في مكان واحد" />
+<meta property="og:description" content="كل تحويل على فودافون كاش وباقي المحافظ بيتسجل لوحده من الرسالة. أرصدة كل خط، وحدود التحويل، وديون العملاء، من غير كشكول." />
+<meta property="og:url" content="https://samer-salah.github.io/sawa-cash-releases/" />
+<meta property="og:image" content="https://samer-salah.github.io/sawa-cash-releases/assets/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="تطبيق Sawa Cash يجمع كل محافظك الإلكترونية في شاشة واحدة" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Sawa Cash | كل محافظك ودفتر ديونك في مكان واحد" />
+<meta name="twitter:description" content="كل تحويل على فودافون كاش وباقي المحافظ بيتسجل لوحده من الرسالة." />
+<meta name="twitter:image" content="https://samer-salah.github.io/sawa-cash-releases/assets/og-image.jpg" />
+
+<!-- Structured data for Google: the organization, the app, and the FAQ below.
+     Keep the FAQPage answers identical to the visible FAQ text. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://samer-salah.github.io/sawa-cash-releases/#org",
+      "name": "Sawa Cash",
+      "alternateName": "سوا كاش",
+      "url": "https://samer-salah.github.io/sawa-cash-releases/",
+      "logo": "https://samer-salah.github.io/sawa-cash-releases/assets/logo.png",
+      "email": "sawacash.app@gmail.com",
+      "telephone": "+201017271647",
+      "areaServed": "EG"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://samer-salah.github.io/sawa-cash-releases/#website",
+      "url": "https://samer-salah.github.io/sawa-cash-releases/",
+      "name": "Sawa Cash",
+      "inLanguage": "ar-EG",
+      "publisher": { "@id": "https://samer-salah.github.io/sawa-cash-releases/#org" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Sawa Cash",
+      "alternateName": "سوا كاش",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Android",
+      "inLanguage": "ar-EG",
+      "description": "تطبيق بيقرا رسائل معاملات المحافظ الإلكترونية في مصر ويسجّلها تلقائيًا، مع أرصدة الخطوط وتنبيهات حد التحويل ودفتر ديون العملاء.",
+      "image": "https://samer-salah.github.io/sawa-cash-releases/assets/og-image.jpg",
+      "url": "https://samer-salah.github.io/sawa-cash-releases/",
+      "publisher": { "@id": "https://samer-salah.github.io/sawa-cash-releases/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "كيف يتعامل Sawa Cash مع خصوصية بياناتي؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "التطبيق يقرأ فقط رسائل المعاملات الواردة من مزوّدي المحافظ، ويتجاهل رسائلك الشخصية على هاتفك دون إرسالها. ولا يطلب صلاحية إرسال رسائل أو إجراء مكالمات، فلا يستطيع تحويل أو سحب أي مبلغ. لا نبيع بياناتك، ويمكنك حذف حسابك في أي وقت. التفاصيل الكاملة في سياسة الخصوصية." }
+        },
+        {
+          "@type": "Question",
+          "name": "ما هي الأجهزة وأنظمة التشغيل المدعومة؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "التطبيق نفسه يعمل على أندرويد، ويحتاج جهاز أندرويد إضافي (بوابة) يكون مسؤولًا عن استقبال رسائل الـ SMS من المحافظ وتمريرها للتطبيق." }
+        },
+        {
+          "@type": "Question",
+          "name": "هل التطبيق مجاني أم باشتراك؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "التطبيق مجاني بالكامل في فترة الإطلاق. وبعدها فيه باقات شهرية تبدأ من 49 جنيه حسب عدد الأجهزة والخطوط، والخط الأول بيفضل مجاني. التفاصيل في صفحة الباقات." }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف أبدأ في استخدام التطبيق؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "سجّل بريدك الإلكتروني في نموذج \"اطلب الوصول المبكر\" أسفل الصفحة، وسنتواصل معك بالخطوات عند فتح الوصول لمجموعتك." }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكنني تتبّع أكثر من محفظة في نفس الوقت؟",
+          "acceptedAnswer": { "@type": "Answer", "text": "نعم. يمكنك ربط عدة محافظ وحسابات بنكية وأجهزة، ومتابعة كل حساباتك من تطبيق واحد." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="assets/consent.js" data-ga-id="" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F7F5FB;
+    --surface: #FFFFFF;
+    --ink: #1A1027;
+    --ink-soft: #5B5468;
+    --line: #E7E1F2;
+    --purple: #7C3AED;
+    --purple-deep: #5B21B6;
+    --purple-soft: #F1E9FE;
+    --dark: #150C24;
+    --dark-2: #1E1235;
+    --green: #16A34A;
+    --red: #DC2626;
+    --focus: #7C3AED;
+    --shadow: 0 1px 2px rgba(30, 10, 60, 0.06), 0 10px 28px rgba(60, 20, 120, 0.08);
+    --grad: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 45%, #6D28D9 100%);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #120B1E;
+      --surface: #1B1330;
+      --ink: #F1ECFB;
+      --ink-soft: #B8AECB;
+      --line: #33254D;
+      --purple: #A78BFA;
+      --purple-deep: #C4B5FD;
+      --purple-soft: #2A1E45;
+      --dark: #0C0716;
+      --dark-2: #170F29;
+      --green: #4ADE80;
+      --red: #F87171;
+      --focus: #A78BFA;
+      --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 14px 30px rgba(0,0,0,0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #120B1E;
+    --surface: #1B1330;
+    --ink: #F1ECFB;
+    --ink-soft: #B8AECB;
+    --line: #33254D;
+    --purple: #A78BFA;
+    --purple-deep: #C4B5FD;
+    --purple-soft: #2A1E45;
+    --dark: #0C0716;
+    --dark-2: #170F29;
+    --green: #4ADE80;
+    --red: #F87171;
+    --focus: #A78BFA;
+    --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 14px 30px rgba(0,0,0,0.4);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Cairo', 'IBM Plex Sans Arabic', Tahoma, sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  img, svg { max-width: 100%; display: block; }
+  a { color: inherit; }
+  h1, h2, h3 { text-wrap: balance; margin: 0; font-weight: 800; }
+  p { margin: 0; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+  }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding-inline: 24px; }
+  section { padding-block: 88px; }
+  @media (max-width: 720px) { section { padding-block: 56px; } .wrap { padding-inline: 20px; } }
+
+  .eyebrow {
+    font-family: 'IBM Plex Sans Arabic', 'Cairo', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--purple);
+    background: var(--purple-soft);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: 100px;
+  }
+
+  /* ---------- NAV ---------- */
+  .nav {
+    position: sticky; top: 0; z-index: 40;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    max-width: 1120px; margin: 0 auto; padding: 16px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  }
+  .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 19px; }
+  .brand-mark {
+    height: 52px; width: auto; object-fit: contain; margin-block: -9px;
+  }
+  .nav-links { display: flex; align-items: center; gap: 28px; font-size: 14.5px; font-weight: 600; color: var(--ink-soft); }
+  .nav-links a:hover { color: var(--purple); }
+  @media (max-width: 860px) { .nav-links { display: none; } }
+  .nav-cta {
+    font-size: 14px; font-weight: 700; padding: 10px 20px; border-radius: 10px;
+    background: var(--grad); color: #fff; text-decoration: none;
+    box-shadow: var(--shadow);
+  }
+  .nav-cta:hover { filter: brightness(1.06); }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    padding-block: 64px 72px;
+    background: linear-gradient(180deg, var(--purple-soft) 0%, var(--bg) 78%);
+    text-align: center;
+  }
+  .hero-badge { margin-bottom: 26px; }
+  .hero h1 {
+    font-size: clamp(32px, 5.4vw, 56px);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    max-width: 16ch;
+    margin: 0 auto 20px;
+  }
+  .hero h1 .accent {
+    background: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero-sub {
+    font-size: 17.5px;
+    color: var(--ink-soft);
+    max-width: 54ch;
+    margin: 0 auto 34px;
+  }
+  .cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; justify-content: center; }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--grad); color: #fff; text-decoration: none;
+    font-weight: 700; font-size: 16px;
+    padding: 15px 28px; border-radius: 12px;
+    box-shadow: var(--shadow);
+    border: none;
+    transition: transform 0.15s ease, filter 0.15s ease;
+  }
+  .btn-primary:hover { filter: brightness(1.06); transform: translateY(-1px); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--surface); color: var(--ink); text-decoration: none;
+    font-weight: 700; font-size: 16px;
+    padding: 15px 26px; border-radius: 12px;
+    border: 1px solid var(--line);
+    transition: border-color 0.15s ease;
+  }
+  .btn-secondary:hover { border-color: var(--purple); }
+  .form-note-top { font-size: 13.5px; color: var(--ink-soft); margin-top: 18px; }
+
+  .hero-media { margin-top: 56px; display: flex; justify-content: center; }
+  .hero-media img { max-width: 420px; width: 100%; }
+
+  /* ---------- PROBLEM / SOLUTION ---------- */
+  .section-head { max-width: 660px; margin: 0 auto 48px; text-align: center; }
+  .section-head h2 { font-size: clamp(26px, 3.6vw, 36px); margin-block: 14px 12px; }
+  .section-head p { color: var(--ink-soft); font-size: 16px; }
+
+  .split {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+  }
+  @media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
+  .split-card {
+    padding: 32px; border-radius: 18px; border: 1px solid var(--line);
+  }
+  .split-card.problem { background: var(--surface); }
+  .split-card.solution { background: var(--dark); color: #fff; border-color: var(--dark); }
+  .split-card h3 { font-size: 21px; margin-bottom: 12px; }
+  .split-card.solution h3 { color: #fff; }
+  .split-card p { color: var(--ink-soft); font-size: 15.5px; }
+  .split-card.solution p { color: rgba(255,255,255,0.75); }
+  .split-icon {
+    width: 46px; height: 46px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 18px;
+  }
+  .problem .split-icon { background: #FEE2E2; color: var(--red); }
+  .solution .split-icon { background: rgba(255,255,255,0.12); color: #C4B5FD; }
+
+  /* ---------- HOW IT WORKS ---------- */
+  .steps {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; counter-reset: step;
+  }
+  @media (max-width: 900px) { .steps { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+  .step {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+    padding: 26px; text-align: center; position: relative;
+  }
+  .step-num-badge {
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--purple-soft); color: var(--purple);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px;
+    margin: 0 auto 16px;
+  }
+  .step-icon {
+    width: 52px; height: 52px; border-radius: 14px;
+    background: var(--purple-soft);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--purple); margin: 0 auto 18px;
+  }
+  .step h3 { font-size: 17px; margin-bottom: 8px; }
+  .step p { font-size: 14.5px; color: var(--ink-soft); }
+
+  /* ---------- FEATURES / PROVIDERS ---------- */
+  .providers-grid {
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin-bottom: 56px;
+  }
+  @media (max-width: 760px) { .providers-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 460px) { .providers-grid { grid-template-columns: repeat(2, 1fr); } }
+  .provider-chip {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px 10px; text-align: center;
+  }
+  .provider-chip .badge {
+    width: 40px; height: 40px; border-radius: 10px; color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 15px; margin: 0 auto 10px;
+  }
+  .provider-chip .name { font-size: 13.5px; font-weight: 700; }
+  .provider-chip .sub { font-size: 11px; color: var(--ink-soft); }
+
+  .features-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+  }
+  @media (max-width: 900px) { .features-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .features-grid { grid-template-columns: 1fr; } }
+  .feature-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+    padding: 26px;
+  }
+  .feature-card .step-icon { margin: 0 0 16px; }
+  .feature-card h3 { font-size: 16.5px; margin-bottom: 8px; }
+  .feature-card p { font-size: 14px; color: var(--ink-soft); }
+
+  /* ---------- AUDIENCE ---------- */
+  .audience-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 760px) { .audience-grid { grid-template-columns: 1fr; } }
+  .audience-card {
+    border-radius: 18px; padding: 32px; border: 1px solid var(--line);
+  }
+  .audience-card.agents { background: var(--dark-2); color: #fff; border-color: var(--dark-2); }
+  .audience-card.personal { background: var(--surface); }
+  .audience-icon {
+    width: 46px; height: 46px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 16px;
+  }
+  .agents .audience-icon { background: rgba(255,255,255,0.12); color: #C4B5FD; }
+  .personal .audience-icon { background: var(--purple-soft); color: var(--purple); }
+  .audience-card h3 { font-size: 20px; margin-bottom: 12px; }
+  .audience-card.agents p, .audience-card.agents li { color: rgba(255,255,255,0.78); }
+  .audience-card p, .audience-card li { color: var(--ink-soft); font-size: 15px; }
+  .audience-card ul { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+  .audience-card li { display: flex; align-items: flex-start; gap: 10px; }
+  .audience-card li svg { flex-shrink: 0; margin-top: 3px; color: var(--green); }
+  .agents li svg { color: #86EFAC; }
+
+  /* ---------- IMAGE SHOWCASE ---------- */
+  .showcase {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
+  }
+  @media (max-width: 860px) { .showcase { grid-template-columns: 1fr; gap: 36px; } }
+  .showcase.reverse .showcase-media { order: 2; }
+  @media (max-width: 860px) { .showcase.reverse .showcase-media { order: 0; } }
+  .showcase-media { display: flex; justify-content: center; }
+  .showcase-media img {
+    max-width: 320px; width: 100%; border-radius: 20px;
+  }
+  .showcase-text .eyebrow { margin-bottom: 16px; }
+  .showcase-text h2 { font-size: clamp(24px, 3.2vw, 32px); margin-bottom: 14px; }
+  .showcase-text p { color: var(--ink-soft); font-size: 16px; max-width: 46ch; }
+
+  /* ---------- FAQ ---------- */
+  .faq-list { display: grid; gap: 12px; max-width: 780px; margin: 0 auto; }
+  details.faq-item {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 4px 22px;
+  }
+  details.faq-item summary {
+    cursor: pointer; list-style: none; padding: 18px 0;
+    font-weight: 700; font-size: 15.5px;
+    display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  }
+  details.faq-item summary::-webkit-details-marker { display: none; }
+  .faq-chevron { flex-shrink: 0; transition: transform 0.2s ease; color: var(--purple); }
+  details[open] .faq-chevron { transform: rotate(180deg); }
+  .faq-answer { padding-bottom: 20px; font-size: 14.5px; color: var(--ink-soft); max-width: 66ch; }
+
+  /* ---------- CTA BAND ---------- */
+  .cta-band {
+    background: var(--grad);
+    border-radius: 24px;
+    padding: 56px 40px;
+    text-align: center;
+    color: #fff;
+  }
+  @media (max-width: 600px) { .cta-band { padding: 40px 22px; } }
+  .cta-band h2 { font-size: clamp(24px, 3.4vw, 32px); margin-bottom: 14px; color: #fff; }
+  .cta-band p { color: rgba(255,255,255,0.85); max-width: 52ch; margin: 0 auto 30px; }
+
+  .signup-form {
+    display: flex; gap: 10px; max-width: 460px; margin: 0 auto; flex-wrap: wrap;
+    justify-content: center;
+  }
+  .signup-form input {
+    flex: 1; min-width: 220px;
+    padding: 14px 18px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.12); color: #fff; font-family: inherit; font-size: 15px;
+  }
+  .signup-form input::placeholder { color: rgba(255,255,255,0.65); }
+  .signup-form input:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .signup-form button {
+    padding: 14px 26px; border-radius: 10px; border: none;
+    background: #fff; color: var(--purple-deep); font-weight: 700; font-size: 15px;
+    cursor: pointer; font-family: inherit;
+  }
+  .signup-form button:hover { filter: brightness(0.97); }
+  .form-note { font-size: 12.5px; color: rgba(255,255,255,0.72); margin-top: 14px; }
+  .form-note a { color: #fff; font-weight: 700; text-decoration: underline; }
+  .form-success { display: none; color: #fff; font-weight: 700; font-size: 14.5px; margin-top: 14px; }
+
+  /* ---------- FOOTER ---------- */
+  footer { background: var(--dark); color: rgba(255,255,255,0.85); padding-block: 48px 28px; }
+  .footer-grid {
+    display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px;
+  }
+  @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } }
+  .footer-brand { display: flex; align-items: center; gap: 10px; font-weight: 800; margin-bottom: 12px; color: #fff; font-size: 18px; }
+  .footer-col p { font-size: 13.5px; color: rgba(255,255,255,0.6); }
+  .footer-col h4 { font-size: 14px; color: #fff; margin-bottom: 16px; }
+  .footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .footer-col a { font-size: 13.5px; color: rgba(255,255,255,0.65); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+  .footer-col a:hover { color: #fff; }
+  .footer-bottom {
+    margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.12);
+    font-size: 12.5px; color: rgba(255,255,255,0.5);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  }
+  .footer-bottom a { color: rgba(255,255,255,0.7); }
+  .footer-bottom a:hover { color: #fff; }
+  .footer-tm { margin-top: 12px; padding-top: 0; border-top: 0; font-size: 12px; color: rgba(255,255,255,0.4); }
+  .faq-answer a { color: var(--purple); font-weight: 700; }
+</style>
 </head>
 <body>
-    <div class="card">
-        <h1>Sawa Cash</h1>
-        <p>سوا كاش — متابعة المحافظ والخطوط وتسجيل المعاملات</p>
-        <a href="privacy.html">سياسة الخصوصية · Privacy Policy</a>
-        <a href="delete-account.html">حذف الحساب · Delete Account</a>
-        <a href="mailto:sawacash.app@gmail.com">sawacash.app@gmail.com</a>
-        <a href="https://wa.me/201017271647" dir="ltr">واتساب 01017271647</a>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Sawa Cash" class="brand-mark" />
+      Sawa Cash
     </div>
+    <div class="nav-links">
+      <a href="#problem-solution">المشكلة والحل</a>
+      <a href="#how">كيف يعمل</a>
+      <a href="#features">المميزات</a>
+      <a href="#audience">لمن هذا التطبيق</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+      <a href="plans.html">الباقات</a>
+    </div>
+    <a href="https://github.com/samer-salah/sawa-cash-releases/releases/latest/download/sawa-cash.apk" target="_blank" rel="noopener noreferrer" class="nav-cta">تحميل التطبيق</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-badge">
+      <span class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        نسخة تجريبية لعدد محدود من المستخدمين
+      </span>
+    </div>
+    <h1>تتبّع <span class="accent">أموالك تلقائيًا</span> مع Sawa Cash</h1>
+    <p class="hero-sub">
+      من رسالة SMS إلى دفتر حسابك في ثوانٍ. سجّل كل معاملة عبر محافظك الإلكترونية بدقة ودون عناء الإدخال اليدوي.
+    </p>
+    <div class="cta-row">
+      <a href="https://github.com/samer-salah/sawa-cash-releases/releases/latest/download/sawa-cash.apk" target="_blank" rel="noopener noreferrer" class="btn-primary">
+        تحميل التطبيق
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#access" class="btn-secondary">اطلب الوصول المبكر</a>
+    </div>
+    <p class="form-note-top">متاح حاليًا لمجموعة محدودة للتجربة — غير منشور بعد على متجر Google Play.</p>
+
+    <div class="hero-media">
+      <img src="assets/hero-wallets.png" alt="تطبيق Sawa Cash يجمع كل محافظك الإلكترونية وحساباتك البنكية في شاشة واحدة" loading="eager" />
+    </div>
+  </div>
+</header>
+
+<section id="problem-solution">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-card problem">
+        <div class="split-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 9v4M12 17h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>المشكلة</h3>
+        <p>
+          تسجيل كل حركة يدويًا في جدول أو دفتر أمرٌ مرهق، ومع كثرة المعاملات اليومية يسهل نسيان بعضها أو إدخال أرقام خاطئة. النتيجة: حسابات غير دقيقة، وساعات ضائعة في المطابقة والمقارنة.
+        </p>
+      </div>
+      <div class="split-card solution">
+        <div class="split-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>الحل</h3>
+        <p>
+          يقرأ Sawa Cash رسائل SMS الخاصة بمحافظك تلقائيًا، ويحوّلها فورًا إلى معاملات مسجّلة ومنظّمة. كل حركة — استلام أو دفع — تُسجَّل بدقة في مكانها الصحيح دون أي تدخل يدوي منك.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="background: var(--surface); border-block: 1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">كيف يعمل</span>
+      <h2>أربع خطوات فقط</h2>
+      <p>من وصول الرسالة إلى سجل منظّم، كل شيء يحدث تلقائيًا.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num-badge">1</div>
+        <div class="step-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M4 6l8 7 8-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>تصل رسالة SMS</h3>
+        <p>بعد كل عملية، تصلك رسالة تأكيد من مزوّد المحفظة على هاتفك.</p>
+      </div>
+      <div class="step">
+        <div class="step-num-badge">2</div>
+        <div class="step-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18M3 9v10a2 2 0 002 2h4M21 9v10a2 2 0 01-2 2h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>يقرأها التطبيق</h3>
+        <p>يحلّل Sawa Cash محتوى الرسالة لاستخراج المبلغ والاتجاه والطرف الآخر.</p>
+      </div>
+      <div class="step">
+        <div class="step-num-badge">3</div>
+        <div class="step-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 10h8M8 14h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>يسجّلها ويصنّفها</h3>
+        <p>تُضاف المعاملة تلقائيًا إلى السجل الصحيح ضمن تصنيفها ومحفظتها.</p>
+      </div>
+      <div class="step">
+        <div class="step-num-badge">4</div>
+        <div class="step-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 3v18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 15l4-5 3 3 5-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>تراجع أرصدتك وتقاريرك</h3>
+        <p>تابع رصيدك المحدَّث لحظة بلحظة وتصدّر تقارير واضحة عند الحاجة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase-section">
+  <div class="wrap">
+    <div class="showcase reverse">
+      <div class="showcase-media">
+        <img src="assets/enable-tracking.jpeg" alt="ابدأ في 3 خطوات بسيطة: أنشئ حسابك، فعّل الخطوط، وابدأ المتابعة تلقائيًا" loading="lazy" />
+      </div>
+      <div class="showcase-text">
+        <span class="eyebrow">إعداد بسيط</span>
+        <h2>ابدأ في 3 خطوات بسيطة</h2>
+        <p>أنشئ حسابك بالبريد الإلكتروني ورقم الهاتف، فعّل تتبّع الرسائل، وابدأ المتابعة تلقائيًا — بدون تعقيد وبدون إعدادات طويلة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase-section" style="background: var(--surface); border-block: 1px solid var(--line);">
+  <div class="wrap">
+    <div class="showcase">
+      <div class="showcase-media">
+        <img src="assets/sms-tracking.png" alt="التتبع التلقائي بمجرد وصول رسالة نصية من المحفظة الإلكترونية" loading="lazy" />
+      </div>
+      <div class="showcase-text">
+        <span class="eyebrow">تتبّع لحظي</span>
+        <h2>التتبع التلقائي بمجرد وصول الرسالة</h2>
+        <p>بمجرد وصول رسالة الإشعار من المحفظة، يتعرّف Sawa Cash على المبلغ ويسجّله فورًا دون الحاجة للإدخال اليدوي.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase-section">
+  <div class="wrap">
+    <div class="showcase reverse">
+      <div class="showcase-media">
+        <img src="assets/security-lock.png" alt="بيانات حسابك آمنة ومشفّرة، وSawa Cash يعمل بصلاحية القراءة فقط" loading="lazy" />
+      </div>
+      <div class="showcase-text">
+        <span class="eyebrow">أمان وخصوصية</span>
+        <h2>آمن ومشفّر، وللقراءة فقط</h2>
+        <p>بياناتك مشفّرة وآمنة طوال الوقت. Sawa Cash يقرأ رسائل معاملاتك فقط لتسجيلها، بدون أي صلاحية للدفع أو التحويل أو التصرف نيابة عنك.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">المزوّدون والمميزات</span>
+      <h2>كل محافظك الإليكترونية وحساباتك البنكية في مكان واحد</h2>
+      <p>يدعم Sawa Cash أشهر مقدمي المحافظ الإلكترونية في مصر، ويتيح متابعة حتى 40 محفظة وخط في وقت واحد، مع ميزات مصممة لدقة التتبع.</p>
+    </div>
+
+    <div class="providers-grid">
+      <div class="provider-chip"><span class="badge" style="background:#E4002B">V</span><div class="name">فودافون كاش</div><div class="sub">Vodafone Cash</div></div>
+      <div class="provider-chip"><span class="badge" style="background:#FF7A00">O</span><div class="name">أورانج كاش</div><div class="sub">Orange Cash</div></div>
+      <div class="provider-chip"><span class="badge" style="background:#7C3AED">I</span><div class="name">إنستاباي</div><div class="sub">InstaPay</div></div>
+      <div class="provider-chip"><span class="badge" style="background:#B8006B">E</span><div class="name">إي موني</div><div class="sub">e-money</div></div>
+      <div class="provider-chip"><span class="badge" style="background:#0EA5E9">W</span><div class="name">وي باي</div><div class="sub">We Pay</div></div>
+      <div class="provider-chip"><span class="badge" style="background:#1E1235">B</span><div class="name">تحويلات بنكية</div><div class="sub">Bank Transfers</div></div>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>تتبّع تلقائي</h3>
+        <p>قراءة فورية لرسائل SMS وتحويلها لمعاملات مسجّلة دون تدخل يدوي.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2v6m0 0l3-3m-3 3L9 5M4 12h4m8 0h4M12 16v6m0 0l3-3m-3 3l-3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>تسوية الأرصدة</h3>
+        <p>مطابقة رصيدك المسجَّل مع رصيدك الفعلي لضمان توافق كل الأرقام.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>تصدير التقارير</h3>
+        <p>صدّر سجلاتك وتقاريرك الدورية بسهولة للمراجعة أو المشاركة.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="5" y="2" width="14" height="20" rx="2" stroke="currentColor" stroke-width="2"/><path d="M9 18h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="6" r="1.4" fill="currentColor"/></svg>
+        </div>
+        <h3>إدارة أجهزة متعددة</h3>
+        <p>تابع حتى 40 محفظة وخط وشريحة من مكان واحد. مثالي لوكلاء المحافظ.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 21h18M6 21V10m4 11V10m4 11V10m4 11V10M4 10l8-6 8 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>إدارة الفروع</h3>
+        <p>أضف فروعك وتابع نشاط كل فرع، مع إمكانية مشاركة خط المحفظة الواحد بين حتى 10 فروع.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>حسابات العملاء وإدارة الديون</h3>
+        <p>سجّل اللي العملاء مديونينلك بيه واللي انت مديون بيه لهم، منفصل تمامًا عن رصيد محفظتك.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>كشف حساب عبر واتساب</h3>
+        <p>ابعت لعميلك كشف حساب كامل بديونه ومدفوعاته على واتساب بضغطة واحدة.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/><path d="M2 10h20" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="14" r="1" fill="currentColor"/></svg>
+        </div>
+        <h3>حساب النقدية</h3>
+        <p>تابع الكاش اللي في إيدك منفصل عن محافظك الرقمية، مع رصيد افتتاحي وتصفية بضغطة زر.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="5" y="11" width="14" height="10" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 11V7a4 4 0 018 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>قفل التطبيق</h3>
+        <p>احمِ بياناتك المالية بقفل إضافي على التطبيق، متاح لك أنت بس.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 9v4M12 17h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>تنبيهات حد التحويل الشهري</h3>
+        <p>تعرف قبل ما توصل لحد التحويل الشهري لكل خط، مع تنبيهات عند تجديد الحد.</p>
+      </div>
+      <div class="feature-card">
+        <div class="step-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 3v18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 15l4-5 3 3 5-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>تحليلات وتقارير</h3>
+        <p>شوف مصاريفك ودخلك مصنّفين بالفترة والمحفظة، مع أعلى أيام النشاط.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase-section" style="background: var(--surface); border-block: 1px solid var(--line);">
+  <div class="wrap">
+    <div class="showcase">
+      <div class="showcase-media">
+        <img src="assets/multi-device.jpeg" alt="أضف أجهزتك وحساباتك واربطها جميعًا بـ Sawa Cash" loading="lazy" />
+      </div>
+      <div class="showcase-text">
+        <span class="eyebrow">أجهزة وفروع متعددة</span>
+        <h2>أضف أجهزتك وفروعك وخطوطك</h2>
+        <p>هل لديك أكثر من جهاز أو خط أو فرع؟ اربطهم جميعًا بـ Sawa Cash وتابع حتى 40 محفظة وخط في وقت واحد. كل جهاز يتتبع رسائله المالية، وأنت تدير كل فروعك وحساباتك من تطبيق واحد.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="audience">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">لمن هذا التطبيق</span>
+      <h2>صُمم للوكيل والمستخدم العادي معًا</h2>
+      <p>قيمة مشتركة واحدة: تتبّع تلقائي دقيق، مع ميزات إضافية تناسب كل فئة.</p>
+    </div>
+    <div class="audience-grid">
+      <div class="audience-card agents">
+        <div class="audience-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>لوكلاء المحافظ</h3>
+        <p>تتبّع عمليات خطوطك اليومية في مكان واحد، وقلّل من أخطاء المطابقة اليدوية مع ازدياد عدد المعاملات.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>متابعة عدة شرائح وخطوط في شاشة واحدة</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>سجل منظّم لكل عملية يساعدك في المراجعة اليومية</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>تقارير جاهزة لتسوية حساباتك بشكل أسرع</li>
+        </ul>
+      </div>
+      <div class="audience-card personal">
+        <div class="audience-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2M12 11a4 4 0 100-8 4 4 0 000 8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>للاستخدام الشخصي</h3>
+        <p>أدر أموالك الشخصية عبر محافظك المختلفة بوضوح، واعرف أين تذهب أموالك دون جهد.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>نظرة موحّدة على كل محافظك في مكان واحد</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>تسجيل تلقائي يوفّر عليك وقت الإدخال اليدوي</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>متابعة أوضح لصافي إنفاقك واستلامك</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background: var(--surface); border-block: 1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">الأسئلة الشائعة</span>
+      <h2>إجابات على ما يدور في ذهنك</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>
+          كيف يتعامل Sawa Cash مع خصوصية بياناتي؟
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <p class="faq-answer">التطبيق يقرأ فقط رسائل المعاملات الواردة من مزوّدي المحافظ، ويتجاهل رسائلك الشخصية على هاتفك دون إرسالها. ولا يطلب صلاحية إرسال رسائل أو إجراء مكالمات، فلا يستطيع تحويل أو سحب أي مبلغ. لا نبيع بياناتك، ويمكنك حذف حسابك في أي وقت. التفاصيل الكاملة في <a href="privacy.html">سياسة الخصوصية</a>.</p>
+      </details>
+      <details class="faq-item">
+        <summary>
+          ما هي الأجهزة وأنظمة التشغيل المدعومة؟
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <p class="faq-answer">التطبيق نفسه يعمل على أندرويد، ويحتاج جهاز أندرويد إضافي (بوابة) يكون مسؤولًا عن استقبال رسائل الـ SMS من المحافظ وتمريرها للتطبيق.</p>
+      </details>
+      <details class="faq-item">
+        <summary>
+          هل التطبيق مجاني أم باشتراك؟
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <p class="faq-answer">التطبيق مجاني بالكامل في فترة الإطلاق. وبعدها فيه باقات شهرية تبدأ من 49 جنيه حسب عدد الأجهزة والخطوط، والخط الأول بيفضل مجاني. التفاصيل في <a href="plans.html">صفحة الباقات</a>.</p>
+      </details>
+      <details class="faq-item">
+        <summary>
+          كيف أبدأ في استخدام التطبيق؟
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <p class="faq-answer">سجّل بريدك الإلكتروني في نموذج "اطلب الوصول المبكر" أسفل الصفحة، وسنتواصل معك بالخطوات عند فتح الوصول لمجموعتك.</p>
+      </details>
+      <details class="faq-item">
+        <summary>
+          هل يمكنني تتبّع أكثر من محفظة في نفس الوقت؟
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </summary>
+        <p class="faq-answer">نعم. يمكنك ربط عدة محافظ وحسابات بنكية وأجهزة، ومتابعة كل حساباتك من تطبيق واحد.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="access">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>كن من أوائل المستخدمين</h2>
+      <p>التطبيق حاليًا في مرحلة اختبار مع مجموعة محدودة. سجّل اهتمامك وسنتواصل معك عند فتح الوصول.</p>
+      <form class="signup-form" id="waitlist-form" onsubmit="return false;">
+        <input type="email" id="waitlist-email" placeholder="بريدك الإلكتروني" required aria-label="البريد الإلكتروني" />
+        <button type="submit">سجّل اهتمامك</button>
+      </form>
+      <p class="form-note" id="form-note">يمكنك أيضًا مراسلتنا مباشرة على <a href="mailto:sawacash.app@gmail.com">sawacash.app@gmail.com</a> أو على <a href="tel:+201017271647"><bdi dir="ltr">+20 101 727 1647</bdi></a></p>
+      <p class="form-success" id="form-success">كمّل إرسال الرسالة على واتساب عشان طلبك يوصلنا.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Sawa Cash" style="height:42px;width:auto;object-fit:contain;margin-block:-7px;" />
+          Sawa Cash
+        </div>
+        <p>تطبيق لإدارة أموال المحافظ الإلكترونية مع تتبّع تلقائي دقيق للمعاملات عبر قراءة رسائل SMS.</p>
+      </div>
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#problem-solution">المشكلة والحل</a></li>
+          <li><a href="#how">كيف يعمل</a></li>
+          <li><a href="#features">المميزات</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>عن Sawa Cash</h4>
+        <ul>
+          <li><a href="plans.html">الباقات والاشتراك</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="privacy.html">سياسة الخصوصية</a></li>
+          <li><a href="terms.html">شروط الاستخدام</a></li>
+          <li><a href="delete-account.html">مسح الحساب</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li><a href="mailto:sawacash.app@gmail.com"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M4 6l8 7 8-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>sawacash.app@gmail.com</a></li>
+          <li><a href="tel:+201017271647"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><bdi dir="ltr">+20 101 727 1647</bdi></a></li>
+          <li><a href="about.html#contact"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M2 12h20M12 2a15 15 0 010 20 15 15 0 010-20z" stroke="currentColor" stroke-width="2"/></svg>مصر</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Sawa Cash. جميع الحقوق محفوظة.</span>
+      <span><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a></span>
+    </div>
+    <div class="footer-bottom footer-tm">
+      <span>فودافون كاش، أورانج كاش، اتصالات كاش، وي باي، وإنستاباي علامات تجارية مملوكة لأصحابها، أما Sawa Cash فهو تطبيق مستقل ومش تابع لأي منهم.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var form = document.getElementById('waitlist-form');
+    var note = document.getElementById('form-note');
+    var success = document.getElementById('form-success');
+    var emailInput = document.getElementById('waitlist-email');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = emailInput.value.trim();
+      if (!email) return;
+      // No waitlist backend yet: hand the request to WhatsApp so it actually
+      // reaches the team instead of being dropped on the client.
+      var message = 'أهلًا Sawa Cash، عايز أجرّب التطبيق. بريدي: ' + email;
+      var url = 'https://wa.me/201017271647?text=' + encodeURIComponent(message);
+      // window.open returns null when "noopener" is passed, so detach the
+      // opener manually; fall back to same-tab navigation if a popup blocker
+      // swallowed the new tab.
+      var opened = window.open(url, '_blank');
+      if (opened) opened.opener = null;
+      else window.location.href = url;
+      note.style.display = 'none';
+      success.style.display = 'block';
+      success.textContent = 'كمّل إرسال الرسالة على واتساب عشان طلبك يوصلنا. ولو واتساب مافتحش، ابعتلنا على sawacash.app@gmail.com.';
+      form.reset();
+      if (window.gtag) window.gtag('event', 'generate_lead', { method: 'whatsapp' });
+    });
+  })();
+</script>
+
 </body>
 </html>
