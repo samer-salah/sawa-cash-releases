@@ -1,10 +1,10 @@
 {
-  "versionCode": 4000012,
-  "versionName": "1.10",
+  "versionCode": 4000013,
+  "versionName": "1.11",
   "url": "https://github.com/samer-salah/sawa-cash-releases/releases/latest/download/sawa-cash.apk",
-  "publishedAt": "2026-12-09T22:05:25Z",
+  "publishedAt": "2026-12-10T09:07:59Z",
   "notes": {
-    "ar": "• إشعار كل عملية بقى بيوضّح المبلغ واسم الراسل أو المستلم، زي: تم استلام 7,830.60 جنيه، وتحتها من [الاسم].\n• إشعارات جديدة لما اشتراكك يتفعّل فيها ميعاد التجديد، ولما دفعتك تكون بتتراجع.",
-    "en": "• Each transaction notification now shows the amount with the sender's or recipient's name under it.\n• New notices when your subscription is activated (with the renewal date) and when a payment is being reviewed."
+    "ar": "• التطبيق بقى شغال على السيرفر الجديد api.sawacash.app، أسرع وأكثر أمانًا.\n• لازم تحدّث للنسخة دي عشان التطبيق يفضل متصل.",
+    "en": "• The app now runs on the new server, api.sawacash.app: faster and more secure.\n• Update to this version to stay connected."
   }
 }
