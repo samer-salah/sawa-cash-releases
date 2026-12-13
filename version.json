@@ -1,10 +1,10 @@
 {
-  "versionCode": 4000013,
-  "versionName": "1.11",
+  "versionCode": 4000014,
+  "versionName": "1.12",
   "url": "https://github.com/samer-salah/sawa-cash-releases/releases/latest/download/sawa-cash.apk",
-  "publishedAt": "2026-12-10T09:07:59Z",
+  "publishedAt": "2026-12-13T05:39:23Z",
   "notes": {
-    "ar": "• التطبيق بقى شغال على السيرفر الجديد api.sawacash.app، أسرع وأكثر أمانًا.\n• لازم تحدّث للنسخة دي عشان التطبيق يفضل متصل.",
-    "en": "• The app now runs on the new server, api.sawacash.app: faster and more secure.\n• Update to this version to stay connected."
+    "ar": "• تحويل الفلوس بين خطين في نفس التطبيق بيتسجل دلوقتي عمليتين: صادر على الخط اللي بعت ووارد على الخط اللي استلم.\\n• رصيد الخط التاني بيتحدّث بعد التحويل.\\n• الرسالة اللي بتوصل مرتين مابتتحسبش مرتين.\\n• تصحيح في قراءة رسايل فودافون كاش اللي بتستخدم نفس رقم العملية للصادر والوارد.",
+    "en": "• A transfer between two of your lines now records two transactions: outgoing on the sending line and incoming on the receiving line.\\n• The second line's balance updates after the transfer.\\n• A message that arrives twice is counted once.\\n• Fixed reading of Vodafone Cash messages that use the same transaction ID for the outgoing and the incoming message."
   }
 }
