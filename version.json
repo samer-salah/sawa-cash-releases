@@ -1,10 +1,10 @@
 {
-  "versionCode": 4000015,
-  "versionName": "1.13",
+  "versionCode": 4000016,
+  "versionName": "1.14",
   "url": "https://github.com/samer-salah/sawa-cash-releases/releases/latest/download/sawa-cash.apk",
-  "publishedAt": "2026-12-13T06:34:52Z",
+  "publishedAt": "2026-12-16T22:34:34Z",
   "notes": {
-    "ar": "• حذف أزرار الشرايح (كل الشرائح، شريحة 1، شريحة 2) من شاشة المعاملات.\\n• المعاملات دايمًا مقصورة على الرقم المختار من الرئيسية.",
-    "en": "• Removed the SIM filter tabs (All SIMs, SIM 1, SIM 2) from the Transactions screen.\\n• Transactions are now always scoped to the line selected on Home."
+    "ar": "• إشعار العملية يعرض النوع والمبلغ والعملة من رد السيرفر.\n• «تم تحويل مبلغ» للصادر و«تم استلام مبلغ» للوارد.\n• تحسين سرعة الاستجابة والتنقل وتنفيذ الأوامر.",
+    "en": "• Transaction notifications show the type, amount and currency from the server.\n• \"Transfer sent\" for outgoing and \"Transfer received\" for incoming.\n• Faster response, navigation and command execution."
   }
 }
