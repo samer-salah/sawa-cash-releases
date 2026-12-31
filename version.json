@@ -1,10 +1,10 @@
 {
-  "versionCode": 4000016,
-  "versionName": "1.14",
+  "versionCode": 4000017,
+  "versionName": "1.15",
   "url": "https://github.com/samer-salah/sawa-cash-releases/releases/latest/download/sawa-cash.apk",
-  "publishedAt": "2026-12-16T22:34:34Z",
+  "publishedAt": "2026-12-31T02:22:06Z",
   "notes": {
-    "ar": "• إشعار العملية يعرض النوع والمبلغ والعملة من رد السيرفر.\n• «تم تحويل مبلغ» للصادر و«تم استلام مبلغ» للوارد.\n• تحسين سرعة الاستجابة والتنقل وتنفيذ الأوامر.",
-    "en": "• Transaction notifications show the type, amount and currency from the server.\n• \"Transfer sent\" for outgoing and \"Transfer received\" for incoming.\n• Faster response, navigation and command execution."
+    "ar": "• تصحيح محاسبي كامل: إجمالي المدخول/المدفوعات/الرسوم يعكس المبالغ الحقيقية، والرصيد يُحسب من صافي الحركات.\n• إصلاحات تجربة المستخدم وإشعار قراءة جهات الاتصال قبل طلب الإذن.\n• إصلاحات المبدّلات وقاعدة البيانات وإعدادات الخطة عند التشغيل.\n• تحسينات الأمان والأداء واستقرار التطبيق.",
+    "en": "• Full accounting fix: inbound/outbound/fees totals reflect real amounts, and the balance is computed from the net of movements.\n• User-experience fixes and a read-contacts disclosure shown before the permission request.\n• Migration, boot-time plan seeding and startup fixes.\n• Security, performance and stability improvements."
   }
 }
