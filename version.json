@@ -1,10 +1,10 @@
 {
-  "versionCode": 4000017,
-  "versionName": "1.15",
+  "versionCode": 4000018,
+  "versionName": "1.16",
   "url": "https://github.com/samer-salah/sawa-cash-releases/releases/latest/download/sawa-cash.apk",
-  "publishedAt": "2026-12-31T02:22:06Z",
+  "publishedAt": "2026-12-31T19:11:35Z",
   "notes": {
-    "ar": "• تصحيح محاسبي كامل: إجمالي المدخول/المدفوعات/الرسوم يعكس المبالغ الحقيقية، والرصيد يُحسب من صافي الحركات.\n• إصلاحات تجربة المستخدم وإشعار قراءة جهات الاتصال قبل طلب الإذن.\n• إصلاحات المبدّلات وقاعدة البيانات وإعدادات الخطة عند التشغيل.\n• تحسينات الأمان والأداء واستقرار التطبيق.",
-    "en": "• Full accounting fix: inbound/outbound/fees totals reflect real amounts, and the balance is computed from the net of movements.\n• User-experience fixes and a read-contacts disclosure shown before the permission request.\n• Migration, boot-time plan seeding and startup fixes.\n• Security, performance and stability improvements."
+    "ar": "• إصلاح انهيار التطبيق عند الضغط على تبويب المعاملات أو التحليلات.\n• تنقل أسرع بين التبويبات بدون حركة انزلاق ثقيلة أو ضغطات غير مقصودة.\n• إصلاح فلترة الخطوط: يبقى الخط المختار محفوظًا ولا تعود القائمة إلى «كل الخطوط»، وتظهر معاملات الخط المختار فقط.\n• إصلاح تصدير Excel: يعمل الملف حتى مع الرسائل النصية غير المتوافقة، ويُجدَّد تسجيل الدخول تلقائيًا عند انتهاء صلاحيته.\n• عرض اسم الطرف في سطر واحد، وتصغير زر اختيار الخط ليصبح مدمجًا مع باقي الفلاتر.\n• تحسينات استقرار وأداء عامة.",
+    "en": "• Fixed the crash when opening the Transactions or Analytics tab.\n• Faster tab switching with no heavy slide transition and no accidental taps.\n• Fixed line filtering: the picked line stays selected instead of reverting to \"All lines\", and only that line's transactions are listed.\n• Fixed Excel export: the workbook builds even with non-printable SMS text, and an expired session is refreshed automatically.\n• Party names stay on one line, and the line picker is now a compact control beside the other filters.\n• General stability and performance improvements."
   }
 }
