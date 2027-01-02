@@ -1,10 +1,10 @@
 {
-  "versionCode": 4000019,
-  "versionName": "1.17",
+  "versionCode": 4000020,
+  "versionName": "1.18",
   "url": "https://github.com/samer-salah/sawa-cash-releases/releases/latest/download/sawa-cash.apk",
-  "publishedAt": "2027-01-01T01:43:13Z",
+  "publishedAt": "2027-01-02T02:16:09Z",
   "notes": {
-    "ar": "• إصلاح تواريخ العمليات: الرسائل اللي فيها تاريخ ملتبس (زي 01:05 27-01-01) ما بقتش تتسجل بتاريخ 2001، وبيُستخدم وقت استلام الرسالة مع ملاحظة واضحة على العملية.\n• استمرار تسجيل رسائل العمليات في الخلفية بعد تسجيل الخروج أو قفل الشاشة: تسجيل الخروج بيقفل الجلسة بس ومش بيفصل الجهاز. فيه زرار «إلغاء ربط هذا الجهاز» في صفحة الحساب مع توضيح كامل للي بيتم.\n• التحويل بين خطوطك بيظهر على الخطين (سجل صادر وسجل وارد) في قائمة المعاملات وفي فلتر كل خط.\n• أداء أسرع: تقليل تكرار الطلبات (الخطوط والخزنة والأجهزة)، وإزالة تحويل إضافي عند تحميل الأجهزة، وصفحة معاملات أصغر وأسرع.\n• تحسينات استقرار عامة.",
-    "en": "• Fixed transaction dates: messages with an ambiguous stamp (e.g. 01:05 27-01-01) are no longer stored as 2001 — the phone's receipt time is used, and the entry carries a clear note saying so.\n• Background SMS recording now survives signing out or locking the screen: signing out only ends the session, not the device pairing. A new \"Unlink this device\" control in Account explains and revokes it.\n• Transfers between your own lines now appear on both lines (outgoing + incoming entries) in the transactions list and in each line's filter.\n• Faster: fewer duplicate requests for lines, the wallet hub and devices, no extra redirect when loading devices, and a smaller, faster transactions payload.\n• General stability improvements."
+    "ar": "• أيقونة متجر جديدة بهوية سوا كاش.\n• مواءمة كاملة مع سياسات Google Play: توضيح أن التطبيق يسجل المعاملات من رسائل SMS المدعومة فقط، وإزالة أي نصوص لدفع خارج Google Play.\n• تحسينات في شاشات الترحيب والرئيسية لتوضيح طريقة تفعيل المتابعة.\n• تحسينات استقرار عامة.",
+    "en": "• New store icon with the Sawa Cash identity.\n• Full Google Play policy alignment: clearer wording that the app records transactions from supported SMS messages only, and removal of copy about payments outside Google Play.\n• Welcome and Home screen improvements that explain how to enable tracking.\n• General stability improvements."
   }
 }
